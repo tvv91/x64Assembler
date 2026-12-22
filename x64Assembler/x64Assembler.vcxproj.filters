@@ -2,9 +2,33 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="main.cpp" />
-    <ClCompile Include="Sub.asm" />
+    <ClCompile Include="SimpleArithmetic\SimpleArithmetic.cpp">
+      <Filter>SimpleArithmetic</Filter>
+    </ClCompile>
+    <ClCompile Include="LogicalOperations.cpp">
+      <Filter>LogicalOperations</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="Add.asm" />
+    <MASM Include="SimpleArithmetic\Add.asm">
+      <Filter>SimpleArithmetic</Filter>
+    </MASM>
+    <MASM Include="SimpleArithmetic\Sub.asm">
+      <Filter>SimpleArithmetic</Filter>
+    </MASM>
+    <MASM Include="IntegerLogicalAsm.asm">
+      <Filter>LogicalOperations</Filter>
+    </MASM>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="examples.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="SimpleArithmetic">
+      <UniqueIdentifier>{30a8b61c-9668-41e7-a9b2-e501da792f93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LogicalOperations">
+      <UniqueIdentifier>{02b9740f-6529-4ab5-921d-d24dcb9d3695}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
 </Project>
